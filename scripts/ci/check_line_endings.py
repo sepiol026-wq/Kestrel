@@ -1,4 +1,9 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
+# Portions Copyright (c) 2024-2026 Nous Research, Hermes Agent & Qwerty Contributors (MIT License)
+# Modifications Copyright (c) 2026 Sam Sepi0l <248708733+sepiol026-wq@users.noreply.github.com> (AGPL-3.0)
+# Derivative work. All upstream attribution and rights retained.
+
 """Fail when a tracked text file is stored with Windows (CRLF) line endings.
 
 ``.gitattributes`` asks git to store text with LF, but only a client that honours it does so:

@@ -1,3 +1,8 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later AND MIT
+# Portions Copyright (c) 2024-2026 Nous Research, Hermes Agent & Qwerty Contributors (MIT License)
+# Modifications Copyright (c) 2026 Sam Sepi0l <248708733+sepiol026-wq@users.noreply.github.com> (AGPL-3.0)
+# Derivative work. All upstream attribution and rights retained.
+
 """Mounting a finalized session is read-only (#85303): session.resume / its deferred
 hydration / the lazy watch path must NOT clear ``ended_at``/``end_reason`` — only the
 first real turn (prompt.submit) reopens the row, so DB-derived liveness cannot re-light
