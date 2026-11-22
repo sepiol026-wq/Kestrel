@@ -3,7 +3,7 @@
 # Modifications Copyleft (c) 2026 Sam Sepi0l <248708733+sepiol026-wq@users.noreply.github.com> (AGPL-3.0)
 # Derivative work. All upstream attribution and rights retained.
 
-"""Regression for #41403 — ``hermes update`` must restart ALL macOS launchd gateways.
+"""Regression for #41403 — ``kestrel update`` must restart ALL macOS launchd gateways.
 
 The macOS branch of the update's fleet-restart step only restarted the
 invoking profile's LaunchAgent (``get_launchd_label()`` is profile-scoped).
